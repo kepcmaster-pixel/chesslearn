@@ -1,4 +1,4 @@
-# chesslearn
+# chesslearn live dem : https://sage-basbousa-c308d7.netlify.app
 Grandmaster Academy is an interactive, single-file chess training web application designed to take players from beginner to master level.
 
 4-Tier Curriculum: 16 structured lessons covering fundamentals (piece movement, special rules), tactics (forks, pins, back-rank mates), strategy (outposts, pawn structure, Lucena endgame), and master-level concepts (prophylaxis, Zwischenzug, sacrifices).
